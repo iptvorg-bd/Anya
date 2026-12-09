@@ -1,7 +1,7 @@
 {
   "status": "success",
   "total_channels": 131,
-  "updated_at": "12/9/2026, 8:56:55 AM",
+  "updated_at": "12/10/2026, 1:30:31 AM",
   "category_counts": {
     "Bangla": 39,
     "Sports": 23,
@@ -124,7 +124,7 @@
     {
       "name": "Independent TV",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d7df8a2523be6a1fc0c54ddafc046dc2_playmist_independent_400x400.jpg",
-      "url": "https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8",
+      "url": "https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8",
       "category": "Bangla",
       "priority": 13
     },
@@ -159,7 +159,7 @@
     {
       "name": "DBC News",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg",
-      "url": "https://tvsen6.aynaott.com/pF66Tkzxfgjhftyaht/index.m3u8",
+      "url": "https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8",
       "category": "Bangla",
       "priority": 18
     },
