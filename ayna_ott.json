@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "total_channels": 130,
-  "updated_at": "12/30/2026, 9:52:13 AM",
+  "total_channels": 129,
+  "updated_at": "12/30/2026, 7:15:26 PM",
   "category_counts": {
     "Bangla": 39,
-    "Sports": 23,
+    "Sports": 22,
     "Kolkata": 8,
     "Indian": 6,
     "News": 17,
@@ -302,13 +302,6 @@
       "url": "https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8",
       "category": "Sports",
       "priority": 8
-    },
-    {
-      "name": "beIN SPORTS",
-      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
-      "url": "https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8",
-      "category": "Sports",
-      "priority": 9
     },
     {
       "name": "Bein Sports 1",
